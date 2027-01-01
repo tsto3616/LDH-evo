@@ -1,0 +1,160 @@
+protein,protein_name,species,OG,LDH_iso
+NP_001158886.1,L-lactate dehydrogenase A chain isoform 3,Homo_sapiens,OG0001780,L-LDHA
+NP_002292.1,L-lactate dehydrogenase C chain,Homo_sapiens,OG0001780,L-LDHC
+NP_005557.1,L-lactate dehydrogenase A chain isoform 1,Homo_sapiens,OG0001780,L-LDHA
+NP_059144.1,L-lactate dehydrogenase C chain,Homo_sapiens,OG0001780,L-LDHC
+NP_001129541.2,L-lactate dehydrogenase A chain isoform 2,Mus_musculus,OG0001780,L-LDHA
+NP_001355290.1,L-lactate dehydrogenase C chain,Mus_musculus,OG0001780,L-LDHC
+NP_001355291.1,L-lactate dehydrogenase C chain,Mus_musculus,OG0001780,L-LDHC
+NP_034829.1,L-lactate dehydrogenase A chain isoform 1,Mus_musculus,OG0001780,L-LDHA
+NP_038608.1,L-lactate dehydrogenase C chain,Mus_musculus,OG0001780,L-LDHC
+XP_006540742.1,L-lactate dehydrogenase C chain isoform X1,Mus_musculus,OG0001780,L-LDHC
+XP_030098036.1,L-lactate dehydrogenase A chain isoform X1,Mus_musculus,OG0001780,L-LDHA
+XP_021020308.1,LOW QUALITY PROTEIN: L-lactate dehydrogenase A chain-like,Mus_caroli,OG0001780,L-LDHA
+XP_021021939.1,L-lactate dehydrogenase A chain-like,Mus_caroli,OG0001780,L-LDHA
+XP_021021940.1,L-lactate dehydrogenase C chain,Mus_caroli,OG0001780,L-LDHC
+NP_001121092.1,L-lactate dehydrogenase A chain,Ornithorhynchus_anatinus,OG0001780,L-LDHA
+XP_003773575.4,L-lactate dehydrogenase A chain isoform X1,Sarcophilus_harrisii,OG0001780,L-LDHA
+XP_012407912.1,L-lactate dehydrogenase A chain isoform X3,Sarcophilus_harrisii,OG0001780,L-LDHA
+XP_012407913.1,L-lactate dehydrogenase A chain isoform X3,Sarcophilus_harrisii,OG0001780,L-LDHA
+XP_012407914.1,L-lactate dehydrogenase A chain isoform X3,Sarcophilus_harrisii,OG0001780,L-LDHA
+XP_012407915.1,L-lactate dehydrogenase A chain isoform X3,Sarcophilus_harrisii,OG0001780,L-LDHA
+XP_012407916.1,L-lactate dehydrogenase A chain isoform X3,Sarcophilus_harrisii,OG0001780,L-LDHA
+XP_023362000.1,L-lactate dehydrogenase A chain isoform X2,Sarcophilus_harrisii,OG0001780,L-LDHA
+XP_023362002.1,L-lactate dehydrogenase A chain isoform X2,Sarcophilus_harrisii,OG0001780,L-LDHA
+XP_031797777.1,LOW QUALITY PROTEIN: L-lactate dehydrogenase A chain-like,Sarcophilus_harrisii,OG0001780,L-LDHA
+XP_027454885.2,L-lactate dehydrogenase A chain-like isoform X2,Zalophus_californianus,OG0001780,L-LDHA
+XP_035582047.1,L-lactate dehydrogenase A chain-like isoform X1,Zalophus_californianus,OG0001780,L-LDHA
+XP_027446205.2,L-lactate dehydrogenase A chain-like isoform X1,Zalophus_californianus,OG0001780,L-LDHA
+XP_027446495.1,L-lactate dehydrogenase A chain-like isoform X2,Zalophus_californianus,OG0001780,L-LDHA
+XP_035583098.1,L-lactate dehydrogenase A chain-like isoform X3,Zalophus_californianus,OG0001780,L-LDHA
+XP_035577726.1,L-lactate dehydrogenase A chain-like isoform X1,Zalophus_californianus,OG0001780,L-LDHA
+XP_035585253.1,L-lactate dehydrogenase A chain isoform X1,Zalophus_californianus,OG0001780,L-LDHA
+XP_035578222.1,L-lactate dehydrogenase A chain-like,Zalophus_californianus,OG0001780,L-LDHA
+XP_027435160.1,L-lactate dehydrogenase C chain isoform X1,Zalophus_californianus,OG0001780,L-LDHC
+XP_027435161.1,L-lactate dehydrogenase C chain isoform X1,Zalophus_californianus,OG0001780,L-LDHC
+XP_027435162.1,L-lactate dehydrogenase C chain isoform X2,Zalophus_californianus,OG0001780,L-LDHC
+XP_027435738.1,L-lactate dehydrogenase A chain,Zalophus_californianus,OG0001780,L-LDHA
+XP_027430693.1,L-lactate dehydrogenase A chain-like isoform X3,Zalophus_californianus,OG0001780,L-LDHA
+XP_027432209.1,L-lactate dehydrogenase A chain-like,Zalophus_californianus,OG0001780,L-LDHA
+XP_035579777.1,L-lactate dehydrogenase A chain-like isoform X1,Zalophus_californianus,OG0001780,L-LDHA
+XP_027463277.1,L-lactate dehydrogenase A chain-like isoform X1,Zalophus_californianus,OG0001780,L-LDHA
+XP_037679039.1,L-lactate dehydrogenase A chain-like,Choloepus_didactylus,OG0001780,L-LDHA
+XP_037693400.1,L-lactate dehydrogenase A chain-like,Choloepus_didactylus,OG0001780,L-LDHA
+XP_037695199.1,L-lactate dehydrogenase C chain isoform X1,Choloepus_didactylus,OG0001780,L-LDHC
+XP_037695201.1,L-lactate dehydrogenase A chain isoform X3,Choloepus_didactylus,OG0001780,L-LDHA
+XP_037695206.1,L-lactate dehydrogenase A chain isoform X1,Choloepus_didactylus,OG0001780,L-LDHA
+XP_037695207.1,L-lactate dehydrogenase A chain isoform X2,Choloepus_didactylus,OG0001780,L-LDHA
+XP_037659189.1,L-lactate dehydrogenase A chain-like,Choloepus_didactylus,OG0001780,L-LDHA
+XP_037677296.1,L-lactate dehydrogenase A chain,Choloepus_didactylus,OG0001780,L-LDHA
+XP_038620194.1,L-lactate dehydrogenase A chain-like isoform X2,Tachyglossus_aculeatus,OG0001780,L-LDHA
+XP_038620195.1,L-lactate dehydrogenase A chain-like isoform X3,Tachyglossus_aculeatus,OG0001780,L-LDHA
+XP_038620268.1,L-lactate dehydrogenase A chain,Tachyglossus_aculeatus,OG0001780,L-LDHA
+XP_038620269.1,L-lactate dehydrogenase A chain,Tachyglossus_aculeatus,OG0001780,L-LDHA
+XP_049746561.1,L-lactate dehydrogenase A chain isoform X1,Elephas_maximus,OG0001780,L-LDHA
+XP_049746562.1,L-lactate dehydrogenase A chain isoform X2,Elephas_maximus,OG0001780,L-LDHA
+XP_049746574.1,L-lactate dehydrogenase C chain,Elephas_maximus,OG0001780,L-LDHC
+NP_001029268.1,L-lactate dehydrogenase A chain,Pan_troglodytes,OG0001780,L-LDHA
+XP_009458049.1,L-lactate dehydrogenase A chain isoform X1,Pan_troglodytes,OG0001780,L-LDHA
+XP_024202774.1,L-lactate dehydrogenase C chain,Pan_troglodytes,OG0001780,L-LDHC
+XP_024202775.1,L-lactate dehydrogenase C chain,Pan_troglodytes,OG0001780,L-LDHC
+XP_010590497.1,L-lactate dehydrogenase A chain,Loxodonta_africana,OG0001780,L-LDHA
+XP_064144426.1,L-lactate dehydrogenase C chain isoform X1,Loxodonta_africana,OG0001780,L-LDHC
+XP_064144427.1,L-lactate dehydrogenase C chain isoform X2,Loxodonta_africana,OG0001780,L-LDHC
+XP_010600002.1,L-lactate dehydrogenase A chain-like,Loxodonta_africana,OG0001780,L-LDHA
+XP_072471209.1,L-lactate dehydrogenase A chain,Notamacropus_eugenii,OG0001780,L-LDHA
+XP_072468006.1,L-lactate dehydrogenase A chain,Notamacropus_eugenii,OG0001780,L-LDHA
+XP_072475758.1,L-lactate dehydrogenase A chain isoform X1,Notamacropus_eugenii,OG0001780,L-LDHA
+XP_072475759.1,L-lactate dehydrogenase A chain isoform X2,Notamacropus_eugenii,OG0001780,L-LDHA
+XP_074128640.1,L-lactate dehydrogenase A chain isoform X1,Sminthopsis_crassicaudata,OG0001780,L-LDHA
+XP_074128641.1,L-lactate dehydrogenase A chain isoform X2,Sminthopsis_crassicaudata,OG0001780,L-LDHA
+XP_074128642.1,L-lactate dehydrogenase A chain isoform X2,Sminthopsis_crassicaudata,OG0001780,L-LDHA
+XP_074130604.1,LOW QUALITY PROTEIN: L-lactate dehydrogenase A chain-like,Sminthopsis_crassicaudata,OG0001780,L-LDHA
+XP_025748902.1,L-lactate dehydrogenase A chain-like isoform X1,Callorhinus_ursinus,OG0001780,L-LDHA
+XP_025729742.1,L-lactate dehydrogenase A chain-like isoform X1,Callorhinus_ursinus,OG0001780,L-LDHA
+XP_025722086.1,L-lactate dehydrogenase A chain-like isoform X1,Callorhinus_ursinus,OG0001780,L-LDHA
+XP_025725036.1,L-lactate dehydrogenase A chain-like isoform X1,Callorhinus_ursinus,OG0001780,L-LDHA
+XP_073754651.1,L-lactate dehydrogenase A chain-like isoform X1,Callorhinus_ursinus,OG0001780,L-LDHA
+XP_025749580.1,L-lactate dehydrogenase A chain-like isoform X1,Callorhinus_ursinus,OG0001780,L-LDHA
+XP_025734419.1,L-lactate dehydrogenase C chain isoform X1,Callorhinus_ursinus,OG0001780,L-LDHC
+XP_025734420.1,L-lactate dehydrogenase C chain isoform X1,Callorhinus_ursinus,OG0001780,L-LDHC
+XP_025734421.1,L-lactate dehydrogenase C chain isoform X2,Callorhinus_ursinus,OG0001780,L-LDHC
+XP_025734468.1,L-lactate dehydrogenase A chain isoform X2,Callorhinus_ursinus,OG0001780,L-LDHA
+XP_073760986.1,L-lactate dehydrogenase A chain isoform X1,Callorhinus_ursinus,OG0001780,L-LDHA
+XP_025719273.2,L-lactate dehydrogenase A chain-like isoform X1,Callorhinus_ursinus,OG0001780,L-LDHA
+NP_705690.2,"D-lactate dehydrogenase, mitochondrial isoform 1 precursor",Homo_sapiens,OG0007489,D-LDH
+NP_919417.1,"D-lactate dehydrogenase, mitochondrial isoform 2 precursor",Homo_sapiens,OG0007489,D-LDH
+NP_081846.3,"D-lactate dehydrogenase, mitochondrial",Mus_musculus,OG0007489,D-LDH
+XP_021024994.1,"D-lactate dehydrogenase, mitochondrial",Mus_caroli,OG0007489,D-LDH
+XP_028931082.1,"probable D-lactate dehydrogenase, mitochondrial isoform X1",Ornithorhynchus_anatinus,OG0007489,D-LDH
+XP_028931083.1,"probable D-lactate dehydrogenase, mitochondrial isoform X2",Ornithorhynchus_anatinus,OG0007489,D-LDH
+XP_003758617.1,"probable D-lactate dehydrogenase, mitochondrial isoform X1",Sarcophilus_harrisii,OG0007489,D-LDH
+XP_023350960.1,"probable D-lactate dehydrogenase, mitochondrial isoform X2",Sarcophilus_harrisii,OG0007489,D-LDH
+XP_027474831.1,"probable D-lactate dehydrogenase, mitochondrial isoform X1",Zalophus_californianus,OG0007489,D-LDH
+XP_027474832.1,"probable D-lactate dehydrogenase, mitochondrial isoform X2",Zalophus_californianus,OG0007489,D-LDH
+XP_027474833.1,"probable D-lactate dehydrogenase, mitochondrial isoform X3",Zalophus_californianus,OG0007489,D-LDH
+XP_027474834.1,"probable D-lactate dehydrogenase, mitochondrial isoform X4",Zalophus_californianus,OG0007489,D-LDH
+XP_027474836.1,"probable D-lactate dehydrogenase, mitochondrial isoform X5",Zalophus_californianus,OG0007489,D-LDH
+XP_027474837.1,"probable D-lactate dehydrogenase, mitochondrial isoform X6",Zalophus_californianus,OG0007489,D-LDH
+XP_027474838.1,"probable D-lactate dehydrogenase, mitochondrial isoform X7",Zalophus_californianus,OG0007489,D-LDH
+XP_037671530.1,"probable D-lactate dehydrogenase, mitochondrial isoform X1",Choloepus_didactylus,OG0007489,D-LDH
+XP_037671532.1,"probable D-lactate dehydrogenase, mitochondrial isoform X2",Choloepus_didactylus,OG0007489,D-LDH
+XP_037671533.1,"probable D-lactate dehydrogenase, mitochondrial isoform X3",Choloepus_didactylus,OG0007489,D-LDH
+XP_037671534.1,"probable D-lactate dehydrogenase, mitochondrial isoform X4",Choloepus_didactylus,OG0007489,D-LDH
+XP_038609905.1,"probable D-lactate dehydrogenase, mitochondrial",Tachyglossus_aculeatus,OG0007489,D-LDH
+XP_049720910.1,"probable D-lactate dehydrogenase, mitochondrial isoform X1",Elephas_maximus,OG0007489,D-LDH
+XP_049720911.1,"probable D-lactate dehydrogenase, mitochondrial isoform X2",Elephas_maximus,OG0007489,D-LDH
+XP_049720912.1,"probable D-lactate dehydrogenase, mitochondrial isoform X3",Elephas_maximus,OG0007489,D-LDH
+XP_049720913.1,"probable D-lactate dehydrogenase, mitochondrial isoform X4",Elephas_maximus,OG0007489,D-LDH
+XP_049720914.1,"probable D-lactate dehydrogenase, mitochondrial isoform X5",Elephas_maximus,OG0007489,D-LDH
+XP_049720915.1,"probable D-lactate dehydrogenase, mitochondrial isoform X6",Elephas_maximus,OG0007489,D-LDH
+XP_001139010.1,"D-lactate dehydrogenase, mitochondrial",Pan_troglodytes,OG0007489,D-LDH
+XP_010595131.1,"probable D-lactate dehydrogenase, mitochondrial isoform X2",Loxodonta_africana,OG0007489,D-LDH
+XP_064129846.1,"probable D-lactate dehydrogenase, mitochondrial isoform X1",Loxodonta_africana,OG0007489,D-LDH
+XP_072492642.1,"probable D-lactate dehydrogenase, mitochondrial",Notamacropus_eugenii,OG0007489,D-LDH
+XP_074142099.1,"putative D-lactate dehydrogenase, mitochondrial isoform X1",Sminthopsis_crassicaudata,OG0007489,D-LDH
+XP_074142100.1,"putative D-lactate dehydrogenase, mitochondrial isoform X2",Sminthopsis_crassicaudata,OG0007489,D-LDH
+XP_074142101.1,"putative D-lactate dehydrogenase, mitochondrial isoform X3",Sminthopsis_crassicaudata,OG0007489,D-LDH
+XP_074142102.1,"putative D-lactate dehydrogenase, mitochondrial isoform X4",Sminthopsis_crassicaudata,OG0007489,D-LDH
+XP_074142103.1,"putative D-lactate dehydrogenase, mitochondrial isoform X5",Sminthopsis_crassicaudata,OG0007489,D-LDH
+XP_025722026.2,"probable D-lactate dehydrogenase, mitochondrial isoform X5",Callorhinus_ursinus,OG0007489,D-LDH
+XP_025722027.2,"probable D-lactate dehydrogenase, mitochondrial isoform X1",Callorhinus_ursinus,OG0007489,D-LDH
+XP_073746594.1,"probable D-lactate dehydrogenase, mitochondrial isoform X2",Callorhinus_ursinus,OG0007489,D-LDH
+XP_073746595.1,"probable D-lactate dehydrogenase, mitochondrial isoform X3",Callorhinus_ursinus,OG0007489,D-LDH
+NP_001167568.1,L-lactate dehydrogenase B chain isoform LDHB,Homo_sapiens,OG0009172,L-LDHB
+NP_001302466.1,L-lactate dehydrogenase B chain isoform LDHBx,Homo_sapiens,OG0009172,L-LDHB
+NP_002291.1,L-lactate dehydrogenase B chain isoform LDHB,Homo_sapiens,OG0009172,L-LDHB
+NP_001303251.1,L-lactate dehydrogenase B chain isoform Ldhbx,Mus_musculus,OG0009172,L-LDHB
+NP_032518.1,L-lactate dehydrogenase B chain isoform Ldhb,Mus_musculus,OG0009172,L-LDHB
+XP_021020175.1,L-lactate dehydrogenase B chain,Mus_caroli,OG0009172,L-LDHB
+XP_028914549.1,L-lactate dehydrogenase B chain isoform X1,Ornithorhynchus_anatinus,OG0009172,L-LDHB
+XP_012406129.1,L-lactate dehydrogenase B chain,Sarcophilus_harrisii,OG0009172,L-LDHB
+XP_023360259.1,L-lactate dehydrogenase B chain,Sarcophilus_harrisii,OG0009172,L-LDHB
+XP_035584613.1,L-lactate dehydrogenase B chain-like,Zalophus_californianus,OG0009172,L-LDHB
+XP_027461586.1,L-lactate dehydrogenase B chain-like,Zalophus_californianus,OG0009172,L-LDHB
+XP_035584455.1,L-lactate dehydrogenase B chain-like,Zalophus_californianus,OG0009172,L-LDHB
+XP_027450745.1,L-lactate dehydrogenase B chain,Zalophus_californianus,OG0009172,L-LDHB
+XP_035579196.1,L-lactate dehydrogenase B chain-like,Zalophus_californianus,OG0009172,L-LDHB
+XP_035579203.1,L-lactate dehydrogenase B chain-like,Zalophus_californianus,OG0009172,L-LDHB
+XP_037702528.1,L-lactate dehydrogenase B chain,Choloepus_didactylus,OG0009172,L-LDHB
+XP_038623560.1,L-lactate dehydrogenase B chain,Tachyglossus_aculeatus,OG0009172,L-LDHB
+XP_049738562.1,L-lactate dehydrogenase B chain,Elephas_maximus,OG0009172,L-LDHB
+NP_001092031.1,L-lactate dehydrogenase B chain,Pan_troglodytes,OG0009172,L-LDHB
+XP_003405734.1,L-lactate dehydrogenase B chain,Loxodonta_africana,OG0009172,L-LDHB
+XP_072503090.1,L-lactate dehydrogenase B chain,Notamacropus_eugenii,OG0009172,L-LDHB
+XP_072509638.1,L-lactate dehydrogenase B chain isoform X1,Notamacropus_eugenii,OG0009172,L-LDHB
+XP_072509639.1,L-lactate dehydrogenase B chain isoform X2,Notamacropus_eugenii,OG0009172,L-LDHB
+XP_072509640.1,L-lactate dehydrogenase B chain isoform X3,Notamacropus_eugenii,OG0009172,L-LDHB
+XP_072509641.1,L-lactate dehydrogenase B chain isoform X3,Notamacropus_eugenii,OG0009172,L-LDHB
+XP_072456817.1,L-lactate dehydrogenase B chain,Notamacropus_eugenii,OG0009172,L-LDHB
+XP_072469270.1,L-lactate dehydrogenase B chain,Notamacropus_eugenii,OG0009172,L-LDHB
+XP_074124964.1,L-lactate dehydrogenase B chain,Sminthopsis_crassicaudata,OG0009172,L-LDHB
+XP_025705802.1,L-lactate dehydrogenase B chain-like,Callorhinus_ursinus,OG0009172,L-LDHB
+XP_025729048.1,L-lactate dehydrogenase B chain-like,Callorhinus_ursinus,OG0009172,L-LDHB
+XP_025739697.1,L-lactate dehydrogenase B chain-like,Callorhinus_ursinus,OG0009172,L-LDHB
+XP_025735659.1,L-lactate dehydrogenase B chain,Callorhinus_ursinus,OG0009172,L-LDHB
+XP_025716802.1,L-lactate dehydrogenase B chain-like,Callorhinus_ursinus,OG0009172,L-LDHB
+NP_001401162.1,L-lactate dehydrogenase B chain isoform 3,Homo_sapiens,OG0025204,L-LDHB
+XP_028914550.1,L-lactate dehydrogenase B chain isoform X2,Ornithorhynchus_anatinus,OG0025204,L-LDHB
+XP_027474272.1,L-lactate dehydrogenase B chain-like,Zalophus_californianus,OG0025204,L-LDHB
+XP_025704641.1,L-lactate dehydrogenase B chain-like,Callorhinus_ursinus,OG0025204,L-LDHB

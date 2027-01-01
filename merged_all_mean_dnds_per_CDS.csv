@@ -1,0 +1,160 @@
+cds_id,Species,protein_name,Mean_dN_dS
+NM_001165414.2,Homo sapiens,L-lactate dehydrogenase A chain isoform 3,1.204267329045639
+NM_002301.5,Homo sapiens,L-lactate dehydrogenase C chain,1.1423206581865297
+NM_005566.4,Homo sapiens,L-lactate dehydrogenase A chain isoform 1,1.2106675098223032
+NM_017448.5,Homo sapiens,L-lactate dehydrogenase C chain,1.1423206581865297
+NM_001136069.2,Mus musculus,L-lactate dehydrogenase A chain isoform 2,1.3731950675721156
+NM_001368361.1,Mus musculus,L-lactate dehydrogenase C chain,1.3281461753019745
+NM_001368362.1,Mus musculus,L-lactate dehydrogenase C chain,1.3281461753019745
+NM_010699.2,Mus musculus,L-lactate dehydrogenase A chain isoform 1,1.379645039777892
+NM_013580.4,Mus musculus,L-lactate dehydrogenase C chain,1.3281461753019745
+XM_006540679.1,Mus musculus,L-lactate dehydrogenase C chain isoform X1,1.3281461753019745
+XM_030242176.1,Mus musculus,L-lactate dehydrogenase A chain isoform X1,1.379645039777892
+XM_021164649.1,Mus caroli,LOW QUALITY PROTEIN: L-lactate dehydrogenase A chain-like,1.4246740036368284
+XM_021166280.2,Mus caroli,L-lactate dehydrogenase A chain-like,1.4098703700788389
+XM_021166281.2,Mus caroli,L-lactate dehydrogenase C chain,1.4191450365424667
+NM_001127620.1,Ornithorhynchus anatinus,L-lactate dehydrogenase A chain,1.4114730584095294
+XM_003773527.4,Sarcophilus harrisii,L-lactate dehydrogenase A chain isoform X1,1.1712694499902336
+XM_012552458.3,Sarcophilus harrisii,L-lactate dehydrogenase A chain isoform X3,1.1816949207558045
+XM_012552459.3,Sarcophilus harrisii,L-lactate dehydrogenase A chain isoform X3,1.1816949207558045
+XM_012552460.3,Sarcophilus harrisii,L-lactate dehydrogenase A chain isoform X3,1.1816949207558045
+XM_012552461.3,Sarcophilus harrisii,L-lactate dehydrogenase A chain isoform X3,1.1816949207558045
+XM_012552462.3,Sarcophilus harrisii,L-lactate dehydrogenase A chain isoform X3,1.1816949207558045
+XM_023506232.2,Sarcophilus harrisii,L-lactate dehydrogenase A chain isoform X2,1.1755020369873928
+XM_023506234.2,Sarcophilus harrisii,L-lactate dehydrogenase A chain isoform X2,1.1755020369873928
+XM_031941917.1,Sarcophilus harrisii,LOW QUALITY PROTEIN: L-lactate dehydrogenase A chain-like,1.0213653383997545
+XM_027599084.2,Zalophus californianus,L-lactate dehydrogenase A chain-like isoform X2,1.2853235465275448
+XM_035726154.1,Zalophus californianus,L-lactate dehydrogenase A chain-like isoform X1,1.2215843040816732
+XM_027590404.2,Zalophus californianus,L-lactate dehydrogenase A chain-like isoform X1,1.152509598798847
+XM_027590694.1,Zalophus californianus,L-lactate dehydrogenase A chain-like isoform X2,1.0270333264618434
+XM_035727205.1,Zalophus californianus,L-lactate dehydrogenase A chain-like isoform X3,1.0427839324442352
+XM_035721833.1,Zalophus californianus,L-lactate dehydrogenase A chain-like isoform X1,1.119198638893725
+XM_035729360.1,Zalophus californianus,L-lactate dehydrogenase A chain isoform X1,1.208224347335051
+XM_035722329.1,Zalophus californianus,L-lactate dehydrogenase A chain-like,1.1708924821184703
+XM_027579359.1,Zalophus californianus,L-lactate dehydrogenase C chain isoform X1,1.0733029574655366
+XM_027579360.1,Zalophus californianus,L-lactate dehydrogenase C chain isoform X1,1.0733029574655366
+XM_027579361.1,Zalophus californianus,L-lactate dehydrogenase C chain isoform X2,1.0898380983630889
+XM_027579937.2,Zalophus californianus,L-lactate dehydrogenase A chain,1.208224347335051
+XM_027574892.1,Zalophus californianus,L-lactate dehydrogenase A chain-like isoform X3,1.1378248132910713
+XM_027576408.2,Zalophus californianus,L-lactate dehydrogenase A chain-like,1.1167573535237614
+XM_035723884.1,Zalophus californianus,L-lactate dehydrogenase A chain-like isoform X1,1.208224347335051
+XM_027607476.2,Zalophus californianus,L-lactate dehydrogenase A chain-like isoform X1,1.2240868979976
+XM_037823111.1,Choloepus didactylus,L-lactate dehydrogenase A chain-like,1.1450464172242398
+XM_037837472.1,Choloepus didactylus,L-lactate dehydrogenase A chain-like,1.088469764013065
+XM_037839271.1,Choloepus didactylus,L-lactate dehydrogenase C chain isoform X1,1.0525063531804786
+XM_037839273.1,Choloepus didactylus,L-lactate dehydrogenase A chain isoform X3,1.019517507791625
+XM_037839278.1,Choloepus didactylus,L-lactate dehydrogenase A chain isoform X1,1.1937942726946895
+XM_037839279.1,Choloepus didactylus,L-lactate dehydrogenase A chain isoform X2,1.1802054907668738
+XM_037803261.1,Choloepus didactylus,L-lactate dehydrogenase A chain-like,1.1525363723531867
+XM_037821368.1,Choloepus didactylus,L-lactate dehydrogenase A chain,1.219775730686611
+XM_038764266.1,Tachyglossus aculeatus,L-lactate dehydrogenase A chain-like isoform X2,1.1989880469756178
+XM_038764267.1,Tachyglossus aculeatus,L-lactate dehydrogenase A chain-like isoform X3,1.209048543322159
+XM_038764340.1,Tachyglossus aculeatus,L-lactate dehydrogenase A chain,1.5200153742623825
+XM_038764341.1,Tachyglossus aculeatus,L-lactate dehydrogenase A chain,1.5200153742623825
+XM_049890604.1,Elephas maximus indicus,L-lactate dehydrogenase A chain isoform X1,1.278390328520572
+XM_049890605.1,Elephas maximus indicus,L-lactate dehydrogenase A chain isoform X2,1.2680276049299883
+XM_049890617.1,Elephas maximus indicus,L-lactate dehydrogenase C chain,1.0062122797870179
+NM_001034096.1,Pan troglodytes,L-lactate dehydrogenase A chain,1.2271870852015605
+XM_009459774.3,Pan troglodytes,L-lactate dehydrogenase A chain isoform X1,1.2056064797265036
+XM_024347006.3,Pan troglodytes,L-lactate dehydrogenase C chain,1.137599847023252
+XM_024347007.3,Pan troglodytes,L-lactate dehydrogenase C chain,1.137599847023252
+XM_010592195.3,Loxodonta africana,L-lactate dehydrogenase A chain,1.224766720543359
+XM_064288356.1,Loxodonta africana,L-lactate dehydrogenase C chain isoform X1,1.0075016326727637
+XM_064288357.1,Loxodonta africana,L-lactate dehydrogenase C chain isoform X2,1.1097897385064464
+XM_010601700.3,Loxodonta africana,L-lactate dehydrogenase A chain-like,1.261861057864312
+XM_072615108.1,Notamacropus eugenii,L-lactate dehydrogenase A chain,1.0779440197443886
+XM_072611905.1,Notamacropus eugenii,L-lactate dehydrogenase A chain,1.0779440197443886
+XM_072619657.1,Notamacropus eugenii,L-lactate dehydrogenase A chain isoform X1,1.0852448738213862
+XM_072619658.1,Notamacropus eugenii,L-lactate dehydrogenase A chain isoform X2,1.079063658185136
+XM_074272539.1,Sminthopsis crassicaudata,L-lactate dehydrogenase A chain isoform X1,1.1586270056356915
+XM_074272540.1,Sminthopsis crassicaudata,L-lactate dehydrogenase A chain isoform X2,1.1638366017137756
+XM_074272541.1,Sminthopsis crassicaudata,L-lactate dehydrogenase A chain isoform X2,1.1638366017137756
+XM_074274503.1,Sminthopsis crassicaudata,LOW QUALITY PROTEIN: L-lactate dehydrogenase A chain-like,0.9293741877857391
+XM_025893117.2,Callorhinus ursinus,L-lactate dehydrogenase A chain-like isoform X1,1.160712425782903
+XM_025873957.2,Callorhinus ursinus,L-lactate dehydrogenase A chain-like isoform X1,1.3971419473964424
+XM_025866301.2,Callorhinus ursinus,L-lactate dehydrogenase A chain-like isoform X1,1.2123408675366607
+XM_025869251.2,Callorhinus ursinus,L-lactate dehydrogenase A chain-like isoform X1,1.1834183342391287
+XM_073898550.1,Callorhinus ursinus,L-lactate dehydrogenase A chain-like isoform X1,1.2088369554966472
+XM_025893795.2,Callorhinus ursinus,L-lactate dehydrogenase A chain-like isoform X1,1.2127834494115373
+XM_025878634.2,Callorhinus ursinus,L-lactate dehydrogenase C chain isoform X1,1.083006418771685
+XM_025878635.2,Callorhinus ursinus,L-lactate dehydrogenase C chain isoform X1,1.083006418771685
+XM_025878636.2,Callorhinus ursinus,L-lactate dehydrogenase C chain isoform X2,1.0992856368451236
+XM_025878683.2,Callorhinus ursinus,L-lactate dehydrogenase A chain isoform X2,1.1756466746682661
+XM_073904885.1,Callorhinus ursinus,L-lactate dehydrogenase A chain isoform X1,1.1622466470863357
+XM_025863488.2,Callorhinus ursinus,L-lactate dehydrogenase A chain-like isoform X1,1.1607965849274233
+NM_153486.4,Homo sapiens,"D-lactate dehydrogenase, mitochondrial isoform 1 precursor",0.9818105976713688
+NM_194436.3,Homo sapiens,"D-lactate dehydrogenase, mitochondrial isoform 2 precursor",0.9848225605354356
+NM_027570.5,Mus musculus,"D-lactate dehydrogenase, mitochondrial",0.8914904126408044
+XM_021169335.3,Mus caroli,"D-lactate dehydrogenase, mitochondrial",0.9052115239703888
+XM_029075249.2,Ornithorhynchus anatinus,"probable D-lactate dehydrogenase, mitochondrial isoform X1",0.7917653994472186
+XM_029075250.2,Ornithorhynchus anatinus,"probable D-lactate dehydrogenase, mitochondrial isoform X2",0.8177671562315055
+XM_003758569.4,Sarcophilus harrisii,"probable D-lactate dehydrogenase, mitochondrial isoform X1",0.8327951425134925
+XM_023495192.2,Sarcophilus harrisii,"probable D-lactate dehydrogenase, mitochondrial isoform X2",0.8220860231167894
+XM_027619030.2,Zalophus californianus,"probable D-lactate dehydrogenase, mitochondrial isoform X1",0.9420857753517706
+XM_027619031.1,Zalophus californianus,"probable D-lactate dehydrogenase, mitochondrial isoform X2",0.8310577359423267
+XM_027619032.2,Zalophus californianus,"probable D-lactate dehydrogenase, mitochondrial isoform X3",0.9201072816537811
+XM_027619033.2,Zalophus californianus,"probable D-lactate dehydrogenase, mitochondrial isoform X4",0.9382943052400005
+XM_027619035.2,Zalophus californianus,"probable D-lactate dehydrogenase, mitochondrial isoform X5",0.855192097499827
+XM_027619036.1,Zalophus californianus,"probable D-lactate dehydrogenase, mitochondrial isoform X6",0.8695356225587921
+XM_027619037.2,Zalophus californianus,"probable D-lactate dehydrogenase, mitochondrial isoform X7",0.8341816799224117
+XM_037815602.1,Choloepus didactylus,"probable D-lactate dehydrogenase, mitochondrial isoform X1",0.9608690466896286
+XM_037815604.1,Choloepus didactylus,"probable D-lactate dehydrogenase, mitochondrial isoform X2",0.9509984209257666
+XM_037815605.1,Choloepus didactylus,"probable D-lactate dehydrogenase, mitochondrial isoform X3",0.9282922822892763
+XM_037815606.1,Choloepus didactylus,"probable D-lactate dehydrogenase, mitochondrial isoform X4",1.0088268554795718
+XM_038753977.1,Tachyglossus aculeatus,"probable D-lactate dehydrogenase, mitochondrial",0.7994163982412923
+XM_049864953.1,Elephas maximus indicus,"probable D-lactate dehydrogenase, mitochondrial isoform X1",0.841336572644746
+XM_049864954.1,Elephas maximus indicus,"probable D-lactate dehydrogenase, mitochondrial isoform X2",0.8024551387173312
+XM_049864955.1,Elephas maximus indicus,"probable D-lactate dehydrogenase, mitochondrial isoform X3",0.8478290242224418
+XM_049864956.1,Elephas maximus indicus,"probable D-lactate dehydrogenase, mitochondrial isoform X4",0.8935730819431448
+XM_049864957.1,Elephas maximus indicus,"probable D-lactate dehydrogenase, mitochondrial isoform X5",0.9353227995875307
+XM_049864958.1,Elephas maximus indicus,"probable D-lactate dehydrogenase, mitochondrial isoform X6",0.8389399867896993
+XM_001139010.7,Pan troglodytes,"D-lactate dehydrogenase, mitochondrial",0.9877900069914716
+XM_010596829.3,Loxodonta africana,"probable D-lactate dehydrogenase, mitochondrial isoform X2",0.8257443661959939
+XM_064273776.1,Loxodonta africana,"probable D-lactate dehydrogenase, mitochondrial isoform X1",0.8343200716103216
+XM_072636541.1,Notamacropus eugenii,"probable D-lactate dehydrogenase, mitochondrial",0.8257702895708443
+XM_074285998.1,Sminthopsis crassicaudata,"putative D-lactate dehydrogenase, mitochondrial isoform X1",0.8168201589537117
+XM_074285999.1,Sminthopsis crassicaudata,"putative D-lactate dehydrogenase, mitochondrial isoform X2",0.8055948422113078
+XM_074286000.1,Sminthopsis crassicaudata,"putative D-lactate dehydrogenase, mitochondrial isoform X3",0.8309897947808552
+XM_074286001.1,Sminthopsis crassicaudata,"putative D-lactate dehydrogenase, mitochondrial isoform X4",0.8622135807268729
+XM_074286002.1,Sminthopsis crassicaudata,"putative D-lactate dehydrogenase, mitochondrial isoform X5",0.7338508563423385
+XM_025866241.2,Callorhinus ursinus,"probable D-lactate dehydrogenase, mitochondrial isoform X5",0.9164172391833475
+XM_025866242.2,Callorhinus ursinus,"probable D-lactate dehydrogenase, mitochondrial isoform X1",0.910741271095836
+XM_073890493.1,Callorhinus ursinus,"probable D-lactate dehydrogenase, mitochondrial isoform X2",0.9125033565105787
+XM_073890494.1,Callorhinus ursinus,"probable D-lactate dehydrogenase, mitochondrial isoform X3",0.8651463429018047
+NM_001174097.3,Homo sapiens,L-lactate dehydrogenase B chain isoform LDHB,1.405170709845582
+NM_001315537.2,Homo sapiens,L-lactate dehydrogenase B chain isoform LDHBx,1.4045650345508656
+NM_002300.8,Homo sapiens,L-lactate dehydrogenase B chain isoform LDHB,1.405170709845582
+NM_001316322.1,Mus musculus,L-lactate dehydrogenase B chain isoform Ldhbx,1.5410048317383926
+NM_008492.3,Mus musculus,L-lactate dehydrogenase B chain isoform Ldhb,1.541602791424259
+XM_021164516.3,Mus caroli,L-lactate dehydrogenase B chain,1.4349058350575443
+XM_029058716.1,Ornithorhynchus anatinus,L-lactate dehydrogenase B chain isoform X1,1.4870768735034232
+XM_012550675.3,Sarcophilus harrisii,L-lactate dehydrogenase B chain,1.3265854876027698
+XM_023504491.2,Sarcophilus harrisii,L-lactate dehydrogenase B chain,1.3265854876027698
+XM_035728720.1,Zalophus californianus,L-lactate dehydrogenase B chain-like,1.2630458493368732
+XM_027605785.2,Zalophus californianus,L-lactate dehydrogenase B chain-like,1.2876106929906803
+XM_035728562.1,Zalophus californianus,L-lactate dehydrogenase B chain-like,1.1863770890242002
+XM_027594944.2,Zalophus californianus,L-lactate dehydrogenase B chain,1.2968207386161315
+XM_035723303.1,Zalophus californianus,L-lactate dehydrogenase B chain-like,1.2194859170843317
+XM_035723310.1,Zalophus californianus,L-lactate dehydrogenase B chain-like,1.2424380376249908
+XM_037846600.1,Choloepus didactylus,L-lactate dehydrogenase B chain,1.399945284488984
+XM_038767632.1,Tachyglossus aculeatus,L-lactate dehydrogenase B chain,1.4923999592893096
+XM_049882605.1,Elephas maximus indicus,L-lactate dehydrogenase B chain,1.2416438720611198
+NM_001098561.1,Pan troglodytes,L-lactate dehydrogenase B chain,1.3887265253981511
+XM_003405686.4,Loxodonta africana,L-lactate dehydrogenase B chain,1.2472005276299916
+XM_072646989.1,Notamacropus eugenii,L-lactate dehydrogenase B chain,1.359214642423008
+XM_072653537.1,Notamacropus eugenii,L-lactate dehydrogenase B chain isoform X1,1.359587536145479
+XM_072653538.1,Notamacropus eugenii,L-lactate dehydrogenase B chain isoform X2,1.3549851723133641
+XM_072653539.1,Notamacropus eugenii,L-lactate dehydrogenase B chain isoform X3,1.3711676234586283
+XM_072653540.1,Notamacropus eugenii,L-lactate dehydrogenase B chain isoform X3,1.3711676234586283
+XM_072600716.1,Notamacropus eugenii,L-lactate dehydrogenase B chain,1.3628462409988815
+XM_072613169.1,Notamacropus eugenii,L-lactate dehydrogenase B chain,1.3628462409988815
+XM_074268863.1,Sminthopsis crassicaudata,L-lactate dehydrogenase B chain,1.3171717289748073
+XM_025850017.2,Callorhinus ursinus,L-lactate dehydrogenase B chain-like,1.2824024886170327
+XM_025873263.2,Callorhinus ursinus,L-lactate dehydrogenase B chain-like,1.4007982886383212
+XM_025883912.2,Callorhinus ursinus,L-lactate dehydrogenase B chain-like,1.2839744776501532
+XM_025879874.2,Callorhinus ursinus,L-lactate dehydrogenase B chain,1.3098465786087123
+XM_025861017.2,Callorhinus ursinus,L-lactate dehydrogenase B chain-like,1.2028311051191891
+NM_001414233.1,Homo sapiens,L-lactate dehydrogenase B chain isoform 3,1.3131339802593973
+XM_029058717.2,Ornithorhynchus anatinus,L-lactate dehydrogenase B chain isoform X2,1.4531020805792698
+XM_027618471.2,Zalophus californianus,L-lactate dehydrogenase B chain-like,1.1267817701906395
+XM_025848856.2,Callorhinus ursinus,L-lactate dehydrogenase B chain-like,1.1612798339555088
